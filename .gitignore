@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+build_*/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Zephyr / NCS
+west.yml.lock
+.west/
+twister-out/
